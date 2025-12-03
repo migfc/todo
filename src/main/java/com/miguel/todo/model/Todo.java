@@ -23,9 +23,15 @@ public class Todo {
         this.description = description;
         this.completed = completed;
     }
+    
+    public Todo() {
+    }
 
     public UUID getId() {
         return id;
+    }
+    public void setId(UUID id) {
+        this.id = id;
     }
 
     public String getTitle() {
